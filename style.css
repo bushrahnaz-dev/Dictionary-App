@@ -45,7 +45,6 @@
 .search{
   height:40px ;
   width:330px;
-  /* background-color: aqua; */
   display: flex;
   align-items: center;
   padding-left: 20px;
