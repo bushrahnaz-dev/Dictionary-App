@@ -33,6 +33,7 @@ async function getMeaning() {
     meaning.innerText=entry.meanings[0].definitions[0].definition || "Meaning not available";
     exp.innerText=`"${entry.meanings[0].definitions[0].example    || "Example not available"}"`
   updateHeart();
+   input.value=''
  }
  catch(error){
     alert(error.message ==='word not found.'
@@ -48,12 +49,12 @@ async function getMeaning() {
   if(event.key=='Enter'){
     getMeaning()
   }
+  
   });
 button.addEventListener('click',()=>{
   getMeaning()
-  
+ 
 })
-
 
  speaker.addEventListener('click', () => {
     const text = document.querySelector('.word h2').innerText;

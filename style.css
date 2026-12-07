@@ -24,7 +24,7 @@
 }
 
 .main{
-  width: 700px;
+  width: 500px;
   background-color: #fff;
   border-radius: 14px;
   box-shadow:0 4px 10px rgba(0, 0, 0, 0.1);
@@ -49,8 +49,7 @@
   align-items: center;
   padding-left: 20px;
   gap: 10px;
-  margin-left:200px;
-  margin-top: 30px;
+  margin: 30px auto;
   border: 2px solid var(--border);
   border-radius: 7px;
      overflow: hidden;
@@ -85,7 +84,7 @@ flex-shrink: 0;
   width: 380px;
   border: 2px solid var(--border);
   border-radius: 8px;
-  margin: 30px 0 30px 180px;
+  margin: 30px auto 50px;
   padding: 20px;
     box-shadow:0 4px 10px rgba(0, 0, 0, 0.1);
 }
